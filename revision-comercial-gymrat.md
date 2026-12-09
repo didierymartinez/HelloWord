@@ -1,5 +1,8 @@
 # Revisión de requisitos: GymRat como producto comercial para gimnasios de Colombia
 
+> **Versión superada.** Las decisiones del 9 de diciembre de 2026 y la versión vigente están en
+> `docs/investigacion/revision-comercial-2026-12.md` de `didierymartinez/gymrat` (PR #87).
+>
 > Diciembre de 2026 · Propuesta para decidir. No cambia todavía la especificación.
 > Base revisada: `main` de `didierymartinez/gymrat` (94 RF: 53 M, 32 S, 9 C; 21 RN; 22 RNF; 13 ADR),
 > el PR #86 (medidas corporales y básculas) y el PR #85 (ocupación).
